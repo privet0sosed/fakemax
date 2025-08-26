@@ -1,0 +1,21 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'ru.oneme.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "ru.oneme.app"
+        minSdk 29
+        targetSdk 36
+        versionCode 6395
+        versionName "25.9.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
